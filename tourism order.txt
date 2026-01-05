@@ -1,0 +1,15 @@
+index page
+about page
+destinations 
+destination details
+packages
+package details
+booking
+register
+login
+dashboard
+history
+wishlist
+payment
+contact
+faq

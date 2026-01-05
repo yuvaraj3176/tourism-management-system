@@ -1,0 +1,143 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #f4e2d8, #eaf1f4);
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Header styling */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #ff5722;
+    font-weight: 700;
+}
+
+/* Payment form container */
+.payment-container {
+    background-color: #fff;
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+/* Form input styling */
+label {
+    font-size: 18px;
+    color: #ff5722;
+    margin-bottom: 5px;
+    display: block;
+    font-weight: 500;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0 25px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    color: #333;
+    background-color: #f1f1f1;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+select:focus {
+    border-color: #ff5722;
+    outline: none;
+}
+
+/* Button styling */
+button {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    background-color: #ff5722;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #e64a19;
+}
+
+/* Payment methods section */
+.payment-methods {
+    margin-bottom: 20px;
+}
+
+.payment-methods select {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    color: #333;
+    font-size: 16px;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* Confirmation message */
+.confirmation-message {
+    background-color: #fffbf1;
+    border: 1px solid #ff5722;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    display: none;
+}
+
+.confirmation-message h2 {
+    color: #ff5722;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.confirmation-message p {
+    font-size: 18px;
+    color: #333;
+    margin-top: 15px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    .payment-container {
+        padding: 25px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    button {
+        font-size: 16px;
+    }
+}

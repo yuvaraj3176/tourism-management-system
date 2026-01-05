@@ -1,0 +1,79 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #ffebf0;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Header styling */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 30px;
+    color: #e91e63; /* Pink */
+    text-shadow: 1px 1px 2px #ff4081; /* Light pink shadow */
+}
+
+/* Form styling */
+form {
+    background-color: #fff3e0; /* Light orange */
+    width: 100%;
+    max-width: 400px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    font-size: 16px;
+    color: #6a1b9a; /* Deep purple */
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+form input {
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ff7043; /* Coral */
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background-color: #fff8e1; /* Very light yellow */
+    color: #6a1b9a;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #ff4081; /* Light pink on focus */
+}
+
+form button {
+    padding: 12px;
+    font-size: 18px;
+    color: #fff;
+    background-color: #ff7043; /* Coral */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+    background-color: #e64a19; /* Darker coral */
+    transform: scale(1.05);
+}

@@ -1,0 +1,192 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(45deg, #ff6f61, #ffcc00, #33cc99); /* Gradient background */
+    color: #fff; /* Light text on colorful background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 20px;
+    background-size: 600% 600%;
+    animation: gradientAnimation 15s ease infinite; /* Animated gradient */
+}
+
+/* Keyframe animation for the gradient */
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Header styling */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #fff;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3); /* Text shadow for some depth */
+}
+
+/* Navigation styling */
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    margin: 0 15px;
+    padding: 12px 20px;
+    border-radius: 30px;
+    background-color: rgba(0, 0, 0, 0.3); /* Transparent black background for links */
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+nav a:hover {
+    color: #ffcc00;
+    background-color: #ff0066; /* Vibrant pinkish background on hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    transform: translateY(-5px); /* Elevate on hover */
+}
+
+/* Section styling */
+section {
+    background: #ffffff; /* White background for contrast */
+    width: 100%;
+    max-width: 900px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-top: 30px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #f9f9f9;
+}
+
+section::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    width: 300%;
+    height: 300%;
+    background: linear-gradient(45deg, #ff6f61, #ffcc00, #33cc99);
+    animation: floating 5s infinite ease-in-out;
+    z-index: 0;
+    background-image: url('tour.jpg');
+}
+
+@keyframes floating {
+    0% {
+        transform: translateX(-200px) translateY(-200px);
+    }
+    100% {
+        transform: translateX(200px) translateY(200px);
+    }
+}
+
+section:hover {
+    transform: translateY(-10px); /* Hover effect: raise the section */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+section h2 {
+    font-size: 32px;
+    color: #ff0066;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2); /* Adding shadow for text */
+}
+
+section p {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    text-align: justify;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        font-size: 18px;
+        margin: 0 8px;
+        padding: 8px 12px;
+    }
+
+    section {
+        padding: 25px;
+        max-width: 100%; /* Allow section to be full width on small screens */
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+    section p {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        font-size: 16px;
+        margin: 0 5px;
+        padding: 6px 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    section p {
+        font-size: 14px;
+    }
+}

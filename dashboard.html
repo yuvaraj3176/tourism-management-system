@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Tourism Management</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>Your Dashboard</h1>
+    </header>
+
+    <!-- Navigation Sidebar -->
+    <nav>
+        <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#statistics">Statistics</a></li>
+            <li><a href="#recent-activities">Recent Activities</a></li>
+            <li><a href="#settings">Settings</a></li>
+            <li><a href="#logout">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Welcome Section -->
+        <section id="overview">
+            <h2>Welcome, [User's Name]</h2>
+            <p>Here's an overview of your recent activity and performance.</p>
+        </section>
+
+        <!-- Statistics Section -->
+        <section id="statistics">
+            <h2>Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>Total Visits</h3>
+                    <p>1234</p>
+                </div>
+                <div class="stat-item">
+                    <h3>Bookings</h3>
+                    <p>56</p>
+                </div>
+                <div class="stat-item">
+                    <h3>Reviews</h3>
+                    <p>89</p>
+                </div>
+                <div class="stat-item">
+                    <h3>Messages</h3>
+                    <p>12</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Activities Section -->
+        <section id="recent-activities">
+            <h2>Recent Activities</h2>
+            <ul>
+                <li>Visited Paris on November 10, 2023</li>
+                <li>Submitted a review for Tokyo on October 25, 2023</li>
+                <li>Booked a trip to Sydney on September 15, 2023</li>
+            </ul>
+        </section>
+
+        <!-- Settings Section -->
+        <section id="settings">
+            <h2>Settings</h2>
+            <form>
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" value="[User's Name]">
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" value="user@example.com">
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password">
+
+                <button type="submit">Save Changes</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 Tourism Management. All rights reserved.</p>
+    </footer>
+</body>
+</html>
