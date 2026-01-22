@@ -27,47 +27,6 @@ This project focuses on HTML and CSS-based UI development with multiple intercon
 
 📜 Booking history
 
-🗂️ Project Structure
-Tourism-Management-System/
-│
-├── index.html
-├── index.css
-├── about.html
-├── about.css
-├── destinations.html
-├── destinations.css
-├── destination-details.html
-├── destination-details.css
-├── packages.html
-├── packages.css
-├── package-details.html
-├── package-details.css
-├── booking.html
-├── booking.css
-├── payment.html
-├── payment.css
-├── emi.html
-├── wishlist.html
-├── wishlist.css
-├── dashboard.html
-├── dashboard.css
-├── login.html
-├── login.css
-├── register.html
-├── register.css
-├── contact.html
-├── contact.css
-├── faq.html
-├── faq.css
-├── history.html
-├── history.css
-├── images/
-│   ├── tourism.jpg
-│   ├── tour.jpg
-│   ├── remo.jpg
-│   └── asus.jpg
-│
-└── tourism order.txt
 
 🛠️ Technologies Used
 
