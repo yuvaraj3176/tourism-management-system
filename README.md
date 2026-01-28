@@ -56,18 +56,14 @@ Open index.html using any modern web browser (Chrome, Edge, Firefox).
 ⚠️ Backend integration not implemented (static project)
 🔧 Can be extended using JavaScript, PHP, or a backend framework
 
-🔮 Future Enhancements
+-> About us page
 
-Backend integration with database
+<img width="1920" height="1080" alt="Screenshot 2026-01-22 125008" src="https://github.com/user-attachments/assets/52b6a1ab-87e0-4054-b664-1e490ef567e7" />
 
-Real-time booking system
+-> Home page
 
-User authentication with validation
-
-Admin dashboard
-
-Responsive design (mobile & tablet support)
-
-Dynamic data using JavaScript or APIs<img width="1920" height="1080" alt="Screenshot 2026-01-22 125008" src="https://github.com/user-attachments/assets/52b6a1ab-87e0-4054-b664-1e490ef567e7" />
 <img width="1920" height="1080" alt="Screenshot 2026-01-22 125022" src="https://github.com/user-attachments/assets/1abd4b7e-7291-4e76-81c1-0d6f15ab2b97" />
+
+-> Wishlist
+
 <img width="1920" height="1080" alt="Screenshot 2026-01-22 130323" src="https://github.com/user-attachments/assets/3c34802c-10b0-4616-aa30-0e3bfec5dce5" />
